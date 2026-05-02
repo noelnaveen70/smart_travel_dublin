@@ -1,0 +1,10 @@
+pandas
+numpy
+pymongo
+psycopg2-binary
+sqlalchemy
+matplotlib
+seaborn
+plotly
+dash
+requests
